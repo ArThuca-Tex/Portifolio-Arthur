@@ -4,19 +4,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=devide-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
     <title>Meu Primeiro Site</title>
 </head>
 
 <body>
+
+    <header class="navbar">
+        <div class="logo">Meu Projeto</div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Sobre Mim</a></li>
+                <li><a href="#">Projetos</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+
+        </nav>
+    </header>
     <section style="text-align: center;">
         <h1 style="color: darkcyan; font-family:Arial;">Bem-Vindo ao meu primeiro website</h1>
         <strong>
-         <p>Estou aprendendo HTML no 2° ano do ensino médio</p>
+            <p>Estou aprendendo HTML no 2° ano do ensino médio</p>
         </strong>
-       
-        <img src="C:\Users\aluno\Pictures\1ddcd3125344c0aa4a2bc6343eb716c8.jpg" style="width: 300px; text-aling: center;">
-   
-   
+
+        <img src="C:\Users\aluno\Pictures\1ddcd3125344c0aa4a2bc6343eb716c8.jpg"
+            style="width: 300px; text-aling: center;">
+
+
     </section>
 
     <!--PARAGRAFO DA AULA 2-->
@@ -31,15 +46,58 @@
         </p>
 
         <a href="https://ge.globo.com/">
-             <button style="background-color: darkcyan; color:white; border: none; padding: 10px 20px;
+            <button style="background-color: darkcyan; color:white; border: none; padding: 10px 20px;
              border-radius: 5px">
                 Ver Projetos
             </button>
         </a>
 
 
+    </section>
+
+    <section class="slider">
+        <div class="slider-content">
+            <input type="ridio" name="btn-radio" id="radio1" checked>
+            <input type="ridio" name="btn-radio" id="radio2">
+            <input type="ridio" name="btn-radio" id="radio3">
+            <input type="ridio" name="btn-radio" id="radio4">
+            
+            <div class="slide-box first">
+                <img src="https://picsum.photos/id/10/800/400" alt="montanhas">
+            </div>
+            
+            <div class="slide-box">
+                <img scr="https://picsum.photos/id/20/800/400" alt="Escrivaninha">
+            </div>
+            
+            
+            <div class="slid-box">
+                <img scr="https://picsum.photos/id/30/800/400" alt="caneca">
+            </div>
+            
+            <div class="slid-box">
+                <img scr="https://picsum.photos/id/50/800/400" alt="animal desconhecido">
+            </div>
+                    <div class="nav-auto">
+                        <div class="auto-btn1"></div>
+                        <div class="auto-btn2"></div>
+                        <div class="auto-btn3"></div>
+                        <div class="auto-btn4"></div>
+                    </div>
+
+        </div>
+
+        <div class="nav-manual">
+            <label for="radio1" class="manual-btn"></label>
+            <label for="radio2" class="manual-btn"></label>
+            <label for="radio3" class="manual-btn"></label>
+            <label for="radio4" class="manual-btn"></label>
+
+        </div>
+
 
     </section>
+
 
 
 
